@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+<style>
+.btn:hover {
+  animation: shake 0.3s ease-in-out;
+}
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-3px); }
+  50% { transform: translateX(3px); }
+  75% { transform: translateX(-3px); }
+  100% { transform: translateX(0); }
+}
+/* Extra Viewing Styles */
+body {
+  background: linear-gradient(120deg, #0f172a, #1e293b);
+  color: #fff;
+  transition: background 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+section {
+  padding: 60px 20px;
+  margin: 20px auto;
+  max-width: 1100px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+h1, h2, h3 {
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+button, .btn, nav a {
+  transition: 0.3s ease;
+  border-radius: 10px;
+  padding: 10px 18px;
+}
+
+button:hover, .btn:hover, nav a:hover {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(6px);
+  transform: scale(1.05);
+}
+
+/* Smooth page animation */
+* {
+  scroll-behavior: smooth;
+}
+
+</style>
+<style>
+.shake-click {
+  animation: shakeClick 0.4s ease-in-out;
+}
+@keyframes shakeClick {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  50% { transform: translateX(4px); }
+  75% { transform: translateX(-4px); }
+  100% { transform: translateX(0); }
+}
+</style>
+</head>
+
+<body>
+
+    <!-- Navbar header section -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <h2 class="logo-heading">Nithin kumar</h2>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars hamburger-icon"></i>
+                <i class="fas fa-times cross-icon"></i>
+            </div>
+
+            <div class="menu">
+                <ul class="menu-list">
+                    <li class="menu-list-items"><a class="links" href="#home">Home</a></li>
+                    <li class="menu-list-items"><a class="links" href="#about">About</a></li>
+                    <li class="menu-list-items"><a class="links" href="#skills">Skills</a></li>
+                    <li class="menu-list-items"><a class="links" href="#certifications">Certifications</a></li>
+                    <li class="menu-list-items"><a class="links" href="#services">Services</a></li>
+                    <li class="menu-list-items"><a class="links" href="#contact">Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main hero banner -->
+    <section id="home" class="hero">
+        <div class="intro">
+            <div class="headings">
+                <h3 class="greet-heading">Hello, I'm</h3>
+                <h1 class="my-heading">Nithin kumar</h1>
+                <h4 class="sub-heading">
+                    Hi, I'm nithin, an aspiring developer who loves solving problems and learning new technologies.
+                </h4>
+            </div>
+
+            <div class="intro-buttons">
+                <a href="#contact"><button class="btn common-btn">Hire Me</button></a>
+                <a href="resume.pdf" download><button class="btn ghost-btn">Get Resume</button></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-text">
+            <h1 class="my-heading">About Me</h1>
+            <p class="lead-para">
+                I'm a highly motivated BCA student with strong adaptability and work ethic. I enjoy programming,
+                exploring web development, and developing problem-solving and teamwork skills.
+            </p>
+            <!-- Upload Photo -->
+            <label for="profileUpload" class="btn common-btn">Upload Your Photo</label>
+            <input type="file" id="profileUpload" accept="image/*" style="display:none;" onchange="previewPhoto(event)">
+        </div>
+
+        <div class="about-image">
+            <img id="profilePreview" src="./Images/heroImg2.avif" alt="About Image" style="display:block;">
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="skills" id="skills">
+        <div class="services-heading">
+            <h1 class="my-heading text-center">Technical Skills</h1>
+        </div>
+
+        <div class="services-content">
+            <div class="my-row">
+                <div class="my-col"><div class="my-card"><h3 class="greet-heading blue-text">HTML</h3></div></div>
+                <div class="my-col"><div class="my-card"><h3 class="greet-heading blue-text">CSS</h3></div></div>
+                <div class="my-col"><div class="my-card"><h3 class="greet-heading blue-text">JavaScript</h3></div></div>
+            </div>
+
+            <div class="my-row">
+                <div class="my-col"><div class="my-card"><h3 class="greet-heading blue-text">Python</h3></div></div>
+                <div class="my-col"><div class="my-card"><h3 class="greet-heading blue-text">MySQL</h3></div></div>
+                <div class="my-col"><div class="my-card"><h3 class="greet-heading blue-text">React Basics</h3></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications" id="certifications">
+        <div class="services-heading">
+            <h1 class="my-heading text-center">Certifications</h1>
+        </div>
+
+        <div class="services-content">
+            <div class="my-row">
+                <div class="my-col"><div class="my-card"><h3 class="greet-heading blue-text">NASSCOM Certification</h3></div></div>
+                <div class="my-col"><div class="my-card"><h3 class="greet-heading blue-text">Harvard Online Course</h3></div></div>
+            </div>
+            <div class="my-row">
+                <div class="my-col"><div class="my-card"><h3 class="greet-heading blue-text">Campus Technology Program</h3></div></div>
+                <div class="my-col"><div class="my-card"><h3 class="greet-heading blue-text">Infosys Springboard</h3></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="services-heading">
+            <h1 class="my-heading text-center">My Services</h1>
+        </div>
+
+        <div class="services-content">
+            <div class="my-row">
+                <div class="my-col">
+                    <div class="my-card"><div class="icon"><i class="fas fa-paint-brush"></i></div><h3 class="greet-heading blue-text">Web Design</h3><p class="small-para">Web design focuses on aesthetics, layout, and usability.</p></div>
+                </div>
+                <div class="my-col">
+                    <div class="my-card"><div class="icon"><i class="fa-solid fa-code"></i></div><h3 class="greet-heading blue-text">Web Development</h3><p class="small-para">Turning designs into functional websites using coding.</p></div>
+                </div>
+            </div>
+
+            <div class="my-row">
+                <div class="my-col"><div class="my-card"><div class="icon"><i class="fas fa-quote-left"></i></div><h3 class="greet-heading blue-text">Content Writing</h3><p class="small-para">Creating engaging and structured website content.</p></div></div>
+                <div class="my-col"><div class="my-card"><div class="icon"><i class="fab fa-wordpress-simple"></i></div><h3 class="greet-heading blue-text">WordPress Dev</h3><p class="small-para">Building and customizing websites using WordPress CMS.</p></div></div>
+                <div class="my-col"><div class="my-card"><div class="icon"><i class="fas fa-video"></i></div><h3 class="greet-heading blue-text">Video Editing</h3><p class="small-para">Editing and optimizing videos for social media & websites.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-heading">
+            <h1 class="my-heading text-center">Contact Me</h1>
+        </div>
+
+        <div class="contact-content">
+            <div class="contact-form-container">
+                <h1 class="greet-heading">Get In Touch</h1>
+                <form class="contact-form">
+                    <input class="form-controls" type="text" placeholder="Your Name">
+                    <input class="form-controls" type="email" placeholder="Your Email">
+                    <input class="form-controls" type="text" placeholder="Your Phone">
+                    <textarea class="form-controls" placeholder="Write your message" cols="30" rows="10"></textarea>
+                    <input class="form-btn btn common-btn" type="submit" value="Send Message">
+                </form>
+            </div>
+
+            <div class="contact-details">
+                <h1 class="greet-heading">My Contact Details</h1>
+                <div class="details"><h5 class="contact-heading">EMAIL</h5><p class="contact-text"><a href="mailto:rp2953347@gmail.com">nithinkumar042006@gmail.com</a></p></div>
+                <div class="details"><h5 class="contact-heading">PHONE</h5><p class="contact-text"><a href="tel:+6362501400">+91 0123456789</a></p></div>
+                <div class="details"><h5 class="contact-heading">FAX</h5><p class="contact-text">+91 0123456789</p></div>
+                <div class="details"><h5 class="contact-heading">ADDRESS</h5><p class="contact-text">San Francisco, CA</p><p>4th Floor 8 Lower</p><p>San Francisco Street, M1 50F</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content text-center">
+            <h4>Copyright © 2025 | Portfolio created by nithin.</h4>
+
+            <div class="social-links">
+                <ul class="footer-menu-list">
+                    <li class="footer-list-items"><a class="footer-links" href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+                    <li class="footer-list-items"><a class="footer-links" href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                    <li class="footer-list-items"><a class="footer-links" href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a></li>
+                    <li class="footer-list-items"><a class="footer-links" href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toggle Script -->
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const menu = document.querySelector('.menu');
+        const barIcon = document.querySelector('.hamburger-icon');
+        const crossIcon = document.querySelector('.cross-icon');
+
+        hamburger.addEventListener('click', () => {
+            menu.classList.toggle('active');
+            barIcon.style.display = barIcon.style.display === 'none' ? 'block' : 'none';
+            crossIcon.style.display = crossIcon.style.display === 'none' ? 'block' : 'none';
+        });
+
+        function previewPhoto(event) {
+            const reader = new FileReader();
+            reader.onload = function () {
+                const output = document.getElementById('profilePreview');
+                output.src = reader.result;
+            }
+            reader.readAsDataURL(event.target.files[0]);
+        }
+        // Shake effect for all nav links
+const navLinks = document.querySelectorAll('nav a');
+navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        link.classList.add('shake-click');
+        setTimeout(() => {
+            link.classList.remove('shake-click');
+        }, 400);
+    });
+});
+</script>
+</body>
+</html>
